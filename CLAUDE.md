@@ -4,7 +4,7 @@ Sitio estático en `docs/` (GitHub Pages, rama `claude/version-2`). La versión 
 
 ## Estado de la experiencia
 
-- **La Cámara del Resignificamiento** (cabina con micrófono en el espacio físico): se usa en la Etapa 6 para que los participantes graben el nuevo significado de sus objetos. En Unreal aparece al final del pasillo de la Etapa 5.
+- **La Cámara del Silencio** (cabina con micrófono en el espacio físico): se usa en la Etapa 6 para que los participantes graben el nuevo significado de sus objetos. En Unreal aparece al final del pasillo de la Etapa 5.
 - En el espacio físico hay **sillas** dispuestas como en el segundo escenario del mundo del mate: tres bien puestas, con Oculus apoyados. Todavía no tienen imagen, así que no hay cambios visuales en la web.
 - Existe una **antesala** entre el espacio físico y la Etapa 1, con una secuencia corta de 5 imágenes (`antesala-01` a `antesala-05`).
 - El segundo escenario del **mundo del mate** se recorre con Oculus.
@@ -14,6 +14,6 @@ Sitio estático en `docs/` (GitHub Pages, rama `claude/version-2`). La versión 
 
 ## Convenciones de contenido
 
-- El nombre se escribe siempre así: «La Cámara del Resignificamiento».
+- El nombre se escribe siempre así: «La Cámara del Silencio».
 - Textos escritos o adaptados por el asistente: `<!-- BORRADOR: revisar -->`.
 - Imagen que falta: marco vacío con la misma proporción (`.marco-vacio`), sin textos, y un comentario `<!-- IMAGEN: nombre -->`.
