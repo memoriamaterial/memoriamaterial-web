@@ -757,3 +757,4 @@ html { overflow-anchor: none; }
 
 /* Etapa 5: la cámara al final del pasillo (reemplaza a los Oculus) */
 .hall__end .oculus svg { width: clamp(120px, 14vw, 200px); }
+#antesala .escena { width: min(100%, calc((100vh - 300px) * 16 / 9)); justify-self: center; }

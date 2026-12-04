@@ -6,7 +6,7 @@ Sitio estático en `docs/` (GitHub Pages, rama `claude/version-2`). La versión 
 
 - **La Cámara del Resignificamiento** (cabina con micrófono en el espacio físico): se usa en la Etapa 6 para que los participantes graben el nuevo significado de sus objetos. En Unreal aparece al final del pasillo de la Etapa 5.
 - En el espacio físico hay **sillas** dispuestas como en el segundo escenario del mundo del mate: tres bien puestas, con Oculus apoyados. Todavía no tienen imagen, así que no hay cambios visuales en la web.
-- Existe una **antesala** entre el espacio físico y la Etapa 1. Falta su imagen.
+- Existe una **antesala** entre el espacio físico y la Etapa 1, con una secuencia corta de 5 imágenes (`antesala-01` a `antesala-05`).
 - El segundo escenario del **mundo del mate** se recorre con Oculus.
 - El **mundo del cuaderno** ya no tiene el libro de recetas: su segundo escenario es un diario que se dibuja con la voz. Falta su imagen.
 - En la web se dice **«espacio físico»**, nunca «aula».

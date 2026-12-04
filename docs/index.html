@@ -9,13 +9,13 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/base.css?v=20261204a">
-  <link rel="stylesheet" href="css/aula.css?v=20261204a">
-  <link rel="stylesheet" href="css/e2.css?v=20261204a">
-  <link rel="stylesheet" href="css/v2.css?v=20261204a">
-  <link rel="stylesheet" href="css/v2-relatos.css?v=20261204a">
-  <link rel="stylesheet" href="css/v2-narrativa.css?v=20261204a">
-  <link rel="stylesheet" href="css/v2-reproductor.css?v=20261204a">
+  <link rel="stylesheet" href="css/base.css?v=20261204b">
+  <link rel="stylesheet" href="css/aula.css?v=20261204b">
+  <link rel="stylesheet" href="css/e2.css?v=20261204b">
+  <link rel="stylesheet" href="css/v2.css?v=20261204b">
+  <link rel="stylesheet" href="css/v2-relatos.css?v=20261204b">
+  <link rel="stylesheet" href="css/v2-narrativa.css?v=20261204b">
+  <link rel="stylesheet" href="css/v2-reproductor.css?v=20261204b">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="v2">
@@ -273,8 +273,13 @@
     <section id="antesala" class="v2-sec antesala" data-rail="Antesala" data-where="unreal" style="--acc:var(--celeste)">
       <div class="antesala__in">
         <h2 class="v2-title antesala__titulo">Una vez dentro de Unreal</h2>
-        <!-- IMAGEN: antesala -->
-        <figure class="marco-vacio" aria-hidden="true"></figure>
+        <figure class="escena escena--serie antesala__serie">
+          <img class="escena__foto" src="assets/img/unreal/antesala-01.webp" width="1600" height="900" alt="La antesala en Unreal: un pasillo entre bloques, con la llave, el mate y el cuaderno sobre pedestales, todo apagado, y una puerta al fondo" loading="lazy" decoding="async">
+          <img class="escena__paso" src="assets/img/unreal/antesala-02.webp" width="1600" height="900" alt="En la antesala se enciende el pedestal del mate" loading="lazy" decoding="async">
+          <img class="escena__paso" src="assets/img/unreal/antesala-03.webp" width="1600" height="900" alt="Se enciende la llave, en amarillo" loading="lazy" decoding="async">
+          <img class="escena__paso" src="assets/img/unreal/antesala-04.webp" width="1600" height="900" alt="Se enciende el cuaderno, en celeste" loading="lazy" decoding="async">
+          <img class="escena__paso" src="assets/img/unreal/antesala-05.webp" width="1600" height="900" alt="La antesala en color: los bloques, los tres objetos y el camino de luz que lleva a la puerta" loading="lazy" decoding="async">
+        </figure>
         <p class="antesala__txt">Se presenta una antesala donde se explica el recorrido que realizarán los participantes.</p>
         <p class="antesala__txt">Una vez que atraviesen la puerta, pasarán a la Etapa 1.</p>
       </div>
@@ -829,6 +834,6 @@
   <script src="js/vendor/DrawSVGPlugin.min.js"></script>
   <script src="js/vendor/ScrollTrigger.min.js"></script>
   <script src="js/vendor/SplitText.min.js"></script>
-  <script type="module" src="js/v2.js?v=20261204a"></script>
+  <script type="module" src="js/v2.js?v=20261204b"></script>
 </body>
 </html>

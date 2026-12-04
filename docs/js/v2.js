@@ -1,11 +1,11 @@
 // Memoria Material · versión 2
 // Una web para EXPLICAR la experiencia. Lo único que se toca: abrir los pop-ups, dar play a un audio,
 // pasar el mouse. Las animaciones muestran la mecánica: el visitante la mira, no la juega.
-import { audio, VOICES } from './audio.js?v=20261204a';
-import { mundosV1 } from './v2-mundos.js?v=20261204a';
-import { relatos } from './v2-relatos.js?v=20261204a';
-import { narrativas } from './v2-narrativa.js?v=20261204a';
-import { reproductor } from './v2-reproductor.js?v=20261204a';
+import { audio, VOICES } from './audio.js?v=20261204b';
+import { mundosV1 } from './v2-mundos.js?v=20261204b';
+import { relatos } from './v2-relatos.js?v=20261204b';
+import { narrativas } from './v2-narrativa.js?v=20261204b';
+import { reproductor } from './v2-reproductor.js?v=20261204b';
 
 // ruido blanco: un 20 % más que el valor anterior (0.00864)
 audio.noiseLevel = 0.0104;
@@ -185,6 +185,15 @@ function serie(fig, ms = 2200, alFinal = 2400) {
   const ver = (k) => pasos.forEach((p, j) => p.classList.toggle('is-on', j === k));
   const sig = () => { i = (i + 1) % pasos.length; ver(i); t = setTimeout(sig, i === pasos.length - 1 ? alFinal : ms); };
   return { ver, play: () => { if (!t) t = setTimeout(sig, ms); }, pause: () => { clearTimeout(t); t = null; }, pasos };
+}
+// --- Antesala: la secuencia corta del escenario (se encienden los objetos y la luz lleva a la puerta) ---
+function antesala() {
+  const fig = $('#antesala .escena--serie');
+  if (!fig) return;
+  const s = serie(fig, 1500, 2600);
+  if (reduce) { s.ver(s.pasos.length - 1); return; }
+  s.ver(0);
+  alVer(fig, s.play, s.pause);
 }
 function etapa1() {
   const sec = $('#e1');
@@ -554,6 +563,7 @@ entradas();
 logo();
 idea();
 espacio();
+antesala();
 etapa1();
 etapa2();
 relatos();
