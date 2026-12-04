@@ -9,13 +9,13 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/base.css?v=20261122a">
-  <link rel="stylesheet" href="css/aula.css?v=20261122a">
-  <link rel="stylesheet" href="css/e2.css?v=20261122a">
-  <link rel="stylesheet" href="css/v2.css?v=20261122a">
-  <link rel="stylesheet" href="css/v2-relatos.css?v=20261122a">
-  <link rel="stylesheet" href="css/v2-narrativa.css?v=20261122a">
-  <link rel="stylesheet" href="css/v2-reproductor.css?v=20261122a">
+  <link rel="stylesheet" href="css/base.css?v=20261204a">
+  <link rel="stylesheet" href="css/aula.css?v=20261204a">
+  <link rel="stylesheet" href="css/e2.css?v=20261204a">
+  <link rel="stylesheet" href="css/v2.css?v=20261204a">
+  <link rel="stylesheet" href="css/v2-relatos.css?v=20261204a">
+  <link rel="stylesheet" href="css/v2-narrativa.css?v=20261204a">
+  <link rel="stylesheet" href="css/v2-reproductor.css?v=20261204a">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="v2">
@@ -57,7 +57,7 @@
         </g>
         <g fill="var(--violeta)"><circle cx="46" cy="34" r="3.5"/><circle cx="46" cy="54" r="3.5"/><circle cx="46" cy="74" r="3.5"/><circle cx="46" cy="94" r="3.5"/><circle cx="46" cy="114" r="3.5"/><circle cx="46" cy="134" r="3.5"/><circle cx="46" cy="154" r="3.5"/></g>
       </symbol>
-      <!-- Tótem (como en la maqueta del aula) -->
+      <!-- Tótem (como en la maqueta del espacio físico) -->
       <symbol id="obj-totem" viewBox="0 0 120 260">
         <ellipse fill="currentColor" cx="60" cy="40" rx="34" ry="12"/>
         <path fill="currentColor" d="M44 52h32l18 194H26z"/>
@@ -227,13 +227,14 @@
           <p class="aula__hint mono">Hacé clic en los puntos para conocer cada parte</p>
         </div>
         <figure class="aula__map" aria-label="El espacio físico: hacé clic en los puntos para conocer cada parte">
-          <img class="aula__img" src="assets/img/unreal/aula.webp" width="1600" height="900" alt="El aula a oscuras, como queda armada para la experiencia: la pantalla de proyección con la bienvenida, las tres estaciones con los Oculus, el camino de luces LED hasta el tótem y el holograma" decoding="async">
-          <button class="spot" style="--x:50.5%;--y:24.5%" data-pop-open="proyector" aria-label="1 · Proyector"><span class="spot__n">1</span></button>
-          <button class="spot" style="--x:56.5%;--y:52%" data-pop-open="estaciones" aria-label="2 · Estaciones"><span class="spot__n">2</span></button>
-          <button class="spot" style="--x:16.5%;--y:58.5%" data-pop-open="oculus" aria-label="3 · Oculus"><span class="spot__n">3</span></button>
-          <button class="spot" style="--x:44%;--y:84%" data-pop-open="luces" aria-label="4 · Luces LED"><span class="spot__n">4</span></button>
-          <button class="spot" style="--x:75.5%;--y:47%" data-pop-open="totem" aria-label="5 · Tótem"><span class="spot__n">5</span></button>
-          <button class="spot" style="--x:92.5%;--y:52%" data-pop-open="holograma" aria-label="6 · Holograma"><span class="spot__n">6</span></button>
+          <img class="aula__img" src="assets/img/fisico/disposicion_inicial.jpg" width="1600" height="900" alt="El espacio físico a oscuras: la pantalla de proyección, las tres estaciones con los Oculus, los cables de luces LED hasta el tótem, la vitrina del holograma y, en la pared derecha, La Cámara del Resignificamiento" decoding="async">
+          <button class="spot" style="--x:50%;--y:26%" data-pop-open="proyector" aria-label="1 · Proyector"><span class="spot__n">1</span></button>
+          <button class="spot" style="--x:55.5%;--y:52%" data-pop-open="estaciones" aria-label="2 · Estaciones"><span class="spot__n">2</span></button>
+          <button class="spot" style="--x:17%;--y:59%" data-pop-open="oculus" aria-label="3 · Oculus"><span class="spot__n">3</span></button>
+          <button class="spot" style="--x:44%;--y:82%" data-pop-open="luces" aria-label="4 · Luces LED"><span class="spot__n">4</span></button>
+          <button class="spot" style="--x:65.3%;--y:47%" data-pop-open="totem" aria-label="5 · Tótem"><span class="spot__n">5</span></button>
+          <button class="spot" style="--x:77.5%;--y:42%" data-pop-open="holograma" aria-label="6 · Holograma"><span class="spot__n">6</span></button>
+          <button class="spot" style="--x:90%;--y:61%" data-pop-open="camara" aria-label="7 · La Cámara del Resignificamiento"><span class="spot__n">7</span></button>
         </figure>
       </div>
 
@@ -252,16 +253,31 @@
       </template>
       <template data-pop="estaciones" data-acc="celeste">
         <h3 data-title>Tres estaciones</h3>
-        <p class="pop__grande">Tres computadoras con luz blanca. En cada una, un participante recorre las seis etapas en Unreal.</p>
+        <p class="pop__grande">Tres computadoras con luz blanca. En cada una, un participante recorre las etapas en Unreal.</p>
       </template>
       <template data-pop="holograma" data-acc="fucsia">
         <h3 data-title>Holograma</h3>
         <p class="pop__grande">Proyectará un ícono que anticipará la siguiente etapa para los asistentes.</p>
       </template>
       <template data-pop="oculus" data-acc="amarillo">
-        <h3 data-title>Oculus · Detector de significado</h3>
-        <p class="pop__grande">Ayudará a los asistentes a encontrar el significado.</p>
+        <h3 data-title>Oculus</h3>
+        <p class="pop__grande">Conectan a los participantes en la ronda del mate</p>
       </template>
+      <template data-pop="camara" data-acc="amarillo">
+        <h3 data-title>La Cámara del Resignificamiento</h3>
+        <p class="pop__grande">La Cámara del Resignificamiento: será usada en la etapa 6 para que los participantes transmitan el significado de sus objetos.</p>
+      </template>
+    </section>
+
+    <!-- ===================== ANTESALA (transición, no es una etapa numerada) ===================== -->
+    <section id="antesala" class="v2-sec antesala" data-rail="Antesala" data-where="unreal" style="--acc:var(--celeste)">
+      <div class="antesala__in">
+        <h2 class="v2-title antesala__titulo">Una vez dentro de Unreal</h2>
+        <!-- IMAGEN: antesala -->
+        <figure class="marco-vacio" aria-hidden="true"></figure>
+        <p class="antesala__txt">Se presenta una antesala donde se explica el recorrido que realizarán los participantes.</p>
+        <p class="antesala__txt">Una vez que atraviesen la puerta, pasarán a la Etapa 1.</p>
+      </div>
     </section>
 
     <!-- ===================== 3 · ETAPA 1 (plantilla de etapa) ===================== -->
@@ -375,6 +391,7 @@
             <article class="llave__panel llave__panel--intro">
               <div class="llave__copy">
                 <h3 class="title">Mundo de la llave</h3>
+                <figure class="mundo-luz"><img src="assets/img/fisico/e2_llave_luz.jpg" width="1600" height="900" alt="El espacio físico iluminado de amarillo" loading="lazy" decoding="async"><figcaption>La iluminación del espacio físico se tiñe de amarillo.</figcaption></figure>
                 <p class="mundo__txt">Los asistentes entran al mundo de la llave y recorren el momento en el que un chico se va a vivir solo.</p>
               </div>
               <div class="door" aria-hidden="true"><span class="door__n mono">Puerta 1</span></div>
@@ -447,6 +464,7 @@
 
       <div class="escena-intro">
         <h3 class="title">Mundo del mate</h3>
+        <figure class="mundo-luz"><img src="assets/img/fisico/e2_mate_luz.jpg" width="1600" height="900" alt="El espacio físico iluminado de magenta" loading="lazy" decoding="async"><figcaption>La iluminación del espacio físico se tiñe de magenta.</figcaption></figure>
         <p>En este mundo los participantes experimentarán el primer mate de una familia que arranca el día y la última ronda de un grupo de amigos de la facultad.</p>
       </div>
 
@@ -476,7 +494,7 @@
       <div class="narrativa" data-narrativa style="--ar:16 / 9" data-voces="mateR3a,mateR3b" data-voces-titulo="Mundo del mate · La ronda">
         <div class="narrativa__media"><figure class="narrativa__marco">
           <div class="narrativa__lienzo">
-            <img data-img="0" src="assets/img/unreal/objetos-07.webp" width="1600" height="900" alt="Sillas flotando y dadas vuelta alrededor de la única silla de pie y encendida, en el centro" loading="lazy" decoding="async">
+            <img data-img="0" src="assets/img/unreal/objetos-07.webp" width="1600" height="900" alt="Sillas desaturadas flotando y, delante, la única silla de pie y encendida, con unos lentes Oculus apoyados" loading="lazy" decoding="async">
             <img data-img="1" src="assets/img/unreal/objetos-08.webp" width="1600" height="900" alt="Las sillas acomodadas en ronda; una de ellas emite luz" loading="lazy" decoding="async">
             <img data-img="2" src="assets/img/unreal/objetos-09.webp" width="1600" height="900" alt="La ronda de sillas: se ilumina otra silla, la de quien habla" loading="lazy" decoding="async">
             <img data-img="3" data-loop src="assets/img/unreal/objetos-10.webp" width="1600" height="900" alt="La ronda de sillas: con cada voz se ilumina una silla distinta" loading="lazy" decoding="async">
@@ -486,11 +504,12 @@
           </div>
         </figure></div>
         <div class="narrativa__textos">
-          <p class="narrativa__bloque" data-img="0"><strong>Al salir de la habitación</strong>, se ingresa a otro espacio abierto con sillas delante, una coloreada y bien ubicada, el resto desaturadas y flotando.</p>
-          <p class="narrativa__bloque" data-img="1">Al sentarse en la silla, el resto se ordena y colorea.</p>
+          <p class="narrativa__bloque" data-img="0"><strong>Al salir de la habitación</strong>, se ingresa a otro espacio abierto con sillas desaturadas y flotando; delante, una coloreada y bien ubicada, en la que se encuentran apoyados unos lentes Oculus.</p>
+          <p class="narrativa__bloque" data-img="0">En el espacio físico se iluminan los lentes Oculus dispuestos en una silla, de forma similar a lo visto en Unreal. Alrededor hay sillas tiradas.</p>
+          <p class="narrativa__bloque" data-img="1">Una vez que el participante se pone los lentes, se observa un escenario igual al visto en Unreal: las sillas se acomodan en una ronda.</p>
           <p class="narrativa__bloque" data-img="2">Se escucha la ronda de amigos debatiendo y reflexionando el momento.</p>
           <p class="narrativa__bloque" data-img="3">Cada vez que se escucha una voz, una silla distinta emite luz.</p>
-          <p class="narrativa__bloque" data-img="4">Una vez termina la ronda, en el centro se revela un agujero que marca el avance al siguiente mundo.</p>
+          <p class="narrativa__bloque" data-img="4">Una vez que termina la ronda, la voz en off les indica regresar a la computadora.</p>
         </div>
       </div>
     </section>
@@ -512,24 +531,38 @@
 
       <div class="escena-intro">
         <h3 class="title">Mundo del cuaderno</h3>
-        <p>Los asistentes entran al mundo del cuaderno y recorren dos cuadernos distintos: uno que se usó para la construcción de una casa propia y otro que muestra una receta que una abuela hace junto a su nieto.</p>
+        <figure class="mundo-luz"><img src="assets/img/fisico/e2_cuaderno_luz.jpg" width="1600" height="900" alt="El espacio físico iluminado de celeste" loading="lazy" decoding="async"><figcaption>La iluminación del espacio físico se tiñe de celeste.</figcaption></figure>
+        <!-- BORRADOR: revisar -->
+        <p>Los asistentes entran al mundo del cuaderno y recorren dos escenarios: primero, los cuadernos con los que se planeó la construcción de una casa propia; después, el diario personal de una de las personas que hablaban ahí, que se dibuja a medida que habla su voz.</p>
       </div>
-      <div class="narrativa" data-narrativa data-zoom="50% 50%" style="--ar:16 / 9" data-voces="cqL2a,cqL2b,cqL2c,cqR2a,cqR2b,cqR2c" data-voces-titulo="Mundo del cuaderno">
+      <div class="narrativa" data-narrativa data-zoom="50% 50%" style="--ar:16 / 9" data-voces="cqL2a,cqL2b,cqL2c" data-voces-titulo="Mundo del cuaderno">
         <div class="narrativa__media"><figure class="narrativa__marco">
           <div class="narrativa__lienzo">
             <img data-img="0" src="assets/img/unreal/objetos-17.webp" width="1600" height="900" alt="Hojas que forman un camino de plataformas hacia el primer cuaderno: la lista de materiales" loading="lazy" decoding="async">
             <img data-img="1" src="assets/img/unreal/objetos-18.webp" width="1600" height="900" alt="Sobre la lista de materiales aparecen, escritas solas, las frases de la pareja que planea la obra" loading="lazy" decoding="async">
-            <img data-img="2" src="assets/img/unreal/objetos-19.webp" width="1600" height="900" alt="El escenario cambia y aparece el cuaderno de recetas" loading="lazy" decoding="async">
-            <img data-img="3" src="assets/img/unreal/objetos-20.webp" width="1600" height="900" alt="Sobre el cuaderno de recetas aparecen las frases de la abuela y el nieto, paso a paso" loading="lazy" decoding="async">
-            <img data-img="4" src="assets/img/unreal/objetos-21.webp" width="1600" height="900" alt="El último cuaderno abierto de par en par: en sus hojas está dibujado un pasillo con una puerta" loading="lazy" decoding="async">
+            <img data-img="2" src="assets/img/unreal/objetos-21.webp" width="1600" height="900" alt="El último cuaderno abierto de par en par: en sus hojas está dibujado un pasillo con una puerta" loading="lazy" decoding="async">
           </div>
         </figure></div>
         <div class="narrativa__textos">
           <p class="narrativa__bloque" data-img="0">Cuadernos y hojas flotan en el espacio. Las hojas se ordenan frente al participante y forman un camino hacia el primer cuaderno.</p>
           <p class="narrativa__bloque" data-img="1">En el cuaderno de materiales se escucha cómo se planea la obra de una casa propia, con martillazos y un taladro de fondo, mientras las anotaciones se escriben solas.</p>
-          <p class="narrativa__bloque" data-img="2">El escenario cambia de color y aparece el cuaderno de recetas.</p>
-          <p class="narrativa__bloque" data-img="3">Una abuela le va dictando a su nieto una torta, paso a paso.</p>
-          <p class="narrativa__bloque" data-img="4">El último cuaderno se abre de par en par: en sus hojas está dibujada la salida a la siguiente etapa.</p>
+          <p class="narrativa__bloque" data-img="2">El último cuaderno se abre de par en par: en sus hojas está dibujada la salida a la siguiente etapa.</p>
+        </div>
+      </div>
+
+      <!-- el segundo escenario: el diario que se dibuja con la voz -->
+      <div class="narrativa" data-narrativa style="--ar:16 / 9">
+        <div class="narrativa__media"><figure class="narrativa__marco">
+          <div class="narrativa__lienzo">
+            <!-- IMAGEN: cuaderno_diario -->
+            <div data-img="0" class="marco-vacio__capa"></div>
+          </div>
+        </figure></div>
+        <div class="narrativa__textos">
+          <p class="narrativa__bloque" data-img="0">El participante se encuentra en un espacio oscuro, donde una voz plantea cómo le gustaría que quede la habitación de su oficina.</p>
+          <p class="narrativa__bloque" data-img="0">A medida que la voz comenta cada cambio, estos se van dibujando y materializando.</p>
+          <p class="narrativa__bloque" data-img="0">Esta voz recuerda momentos de su juventud mientras plantea algunos de esos cambios.</p>
+          <p class="narrativa__bloque" data-img="0">Al finalizar, se dibuja una puerta, que es la salida del escenario y por la que se pasa a la tercera etapa.</p>
         </div>
       </div>
     </section>
@@ -548,7 +581,7 @@
           <div class="narrativa__lienzo">
 <img data-img="0" src="assets/img/unreal/pasillo-01.webp" width="1600" height="900" alt="El pasillo en Unreal: paredes violetas, luces en el techo y una puerta al fondo" loading="lazy" decoding="async">
             <img data-img="1" src="assets/img/unreal/pasillo-02.webp" width="1600" height="900" alt="La puerta cerrada al final del pasillo, con la consigna: depositar el objeto en el tótem para poder pasar" loading="lazy" decoding="async">
-            <img data-img="2" src="assets/img/unreal/aula.webp" width="1600" height="900" alt="El aula: el camino de luces LED lleva de las estaciones al tótem, y al lado está el holograma" loading="lazy" decoding="async">
+            <img data-img="2" src="assets/img/fisico/e3_ilustrativa.jpg" width="1600" height="900" alt="El espacio físico: el camino de luces LED encendido lleva de las estaciones al tótem, y al lado el holograma muestra un ícono" loading="lazy" decoding="async">
           </div>
         </figure></div>
         <div class="narrativa__textos">
@@ -644,9 +677,9 @@
       <div class="narrativa" data-narrativa style="--ar:16 / 9">
         <div class="narrativa__media"><figure class="narrativa__marco">
           <div class="narrativa__lienzo">
-            <img data-img="0" src="assets/img/unreal/aula.webp" width="1600" height="900" alt="El aula: las luces LED vuelven a encenderse y marcan el camino hasta el tótem" loading="lazy" decoding="async">
+            <img data-img="0" src="assets/img/fisico/e4_ilustrativa.jpg" width="1600" height="900" alt="El espacio físico: las luces LED vuelven a encenderse y marcan el camino hasta el tótem" loading="lazy" decoding="async">
             <div data-img="1" class="narrativa__humo">
-              <img src="assets/img/unreal/aula.webp" width="1600" height="900" alt="El aula: el tótem abierto, sin los objetos; solo sale humo blanco que cae por sus lados y se esparce por el piso" loading="lazy" decoding="async">
+              <img src="assets/img/fisico/e4_ilustrativa.jpg" width="1600" height="900" alt="El espacio físico: el tótem abierto, sin los objetos; solo sale un poco de humo blanco del cuenco" loading="lazy" decoding="async">
               <div class="niebla" aria-hidden="true"><i class="n-sube" style="--d:0.00s;--dx:-5cqw"></i><i class="n-sube" style="--d:-0.62s;--dx:5cqw"></i><i class="n-sube" style="--d:-1.24s;--dx:-2.5cqw"></i><i class="n-sube" style="--d:-1.86s;--dx:3.5cqw"></i><i class="n-sube" style="--d:-2.48s;--dx:-6.5cqw"></i><i class="n-sube" style="--d:-3.10s;--dx:6.5cqw"></i><i class="n-sube" style="--d:-3.72s;--dx:-1.5cqw"></i><i class="n-sube" style="--d:-4.34s;--dx:2cqw"></i><i class="n-sube" style="--d:-4.96s;--dx:-4cqw"></i><i class="n-sube" style="--d:-5.58s;--dx:4.5cqw"></i><i class="n-sube" style="--d:-6.20s;--dx:-7.5cqw"></i><i class="n-suelo" style="--d:0.0s;--dx:-14cqw"></i><i class="n-suelo" style="--d:-1.6s;--dx:12cqw"></i><i class="n-suelo" style="--d:-3.2s;--dx:-8cqw"></i><i class="n-suelo" style="--d:-4.8s;--dx:9cqw"></i><i class="n-suelo" style="--d:-6.4s;--dx:-18cqw"></i><i class="n-suelo" style="--d:-8.0s;--dx:15cqw"></i></div>
             </div>
           </div>
@@ -687,54 +720,45 @@
           </div>
           <div class="hall__end" aria-hidden="true">
             <div class="oculus">
-              <svg viewBox="0 0 220 110"><g fill="none" stroke="currentColor" stroke-width="5"><rect x="10" y="18" width="200" height="74" rx="30"/><path d="M92 92c6-18 30-18 36 0"/><path d="M10 50H0M210 50h10"/></g><g fill="currentColor" opacity=".25"><rect x="26" y="32" width="70" height="46" rx="18"/><rect x="124" y="32" width="70" height="46" rx="18"/></g></svg>
+              <svg viewBox="0 0 200 170" aria-hidden="true"><rect x="8" y="8" width="184" height="154" rx="6" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="5"/><rect x="26" y="26" width="148" height="118" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-opacity=".5" stroke-width="2"/><g fill="currentColor" fill-opacity=".28"><path d="M32 42l7 -9l7 9z"/><path d="M48 42l7 -9l7 9z"/><path d="M64 42l7 -9l7 9z"/><path d="M80 42l7 -9l7 9z"/><path d="M96 42l7 -9l7 9z"/><path d="M112 42l7 -9l7 9z"/><path d="M128 42l7 -9l7 9z"/><path d="M144 42l7 -9l7 9z"/><path d="M160 42l7 -9l7 9z"/><path d="M32 58l7 -9l7 9z"/><path d="M48 58l7 -9l7 9z"/><path d="M64 58l7 -9l7 9z"/><path d="M80 58l7 -9l7 9z"/><path d="M96 58l7 -9l7 9z"/><path d="M112 58l7 -9l7 9z"/><path d="M128 58l7 -9l7 9z"/><path d="M144 58l7 -9l7 9z"/><path d="M160 58l7 -9l7 9z"/><path d="M32 74l7 -9l7 9z"/><path d="M48 74l7 -9l7 9z"/><path d="M64 74l7 -9l7 9z"/><path d="M80 74l7 -9l7 9z"/><path d="M96 74l7 -9l7 9z"/><path d="M112 74l7 -9l7 9z"/><path d="M128 74l7 -9l7 9z"/><path d="M144 74l7 -9l7 9z"/><path d="M160 74l7 -9l7 9z"/><path d="M32 90l7 -9l7 9z"/><path d="M48 90l7 -9l7 9z"/><path d="M64 90l7 -9l7 9z"/><path d="M80 90l7 -9l7 9z"/><path d="M96 90l7 -9l7 9z"/><path d="M112 90l7 -9l7 9z"/><path d="M128 90l7 -9l7 9z"/><path d="M144 90l7 -9l7 9z"/><path d="M160 90l7 -9l7 9z"/><path d="M32 106l7 -9l7 9z"/><path d="M48 106l7 -9l7 9z"/><path d="M64 106l7 -9l7 9z"/><path d="M80 106l7 -9l7 9z"/><path d="M96 106l7 -9l7 9z"/><path d="M112 106l7 -9l7 9z"/><path d="M128 106l7 -9l7 9z"/><path d="M144 106l7 -9l7 9z"/><path d="M160 106l7 -9l7 9z"/><path d="M32 122l7 -9l7 9z"/><path d="M48 122l7 -9l7 9z"/><path d="M64 122l7 -9l7 9z"/><path d="M80 122l7 -9l7 9z"/><path d="M96 122l7 -9l7 9z"/><path d="M112 122l7 -9l7 9z"/><path d="M128 122l7 -9l7 9z"/><path d="M144 122l7 -9l7 9z"/><path d="M160 122l7 -9l7 9z"/><path d="M32 138l7 -9l7 9z"/><path d="M48 138l7 -9l7 9z"/><path d="M64 138l7 -9l7 9z"/><path d="M80 138l7 -9l7 9z"/><path d="M96 138l7 -9l7 9z"/><path d="M112 138l7 -9l7 9z"/><path d="M128 138l7 -9l7 9z"/><path d="M144 138l7 -9l7 9z"/><path d="M160 138l7 -9l7 9z"/></g><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="122" y="56" width="20" height="34" rx="10" fill="currentColor" fill-opacity=".6"/><path d="M132 90v26M132 116l-16 22M132 116l16 22M132 116v24"/></g></svg>
               <span class="oculus__pile"></span>
             </div>
-            <p class="mono oculus__label">Detector de significado</p>
+            <p class="mono oculus__label">La Cámara del Resignificamiento</p>
           </div>
           <div class="hall__copy wrap">
             <p class="etapa__lugar">Etapa 5: del espacio físico a Unreal</p>
             <h2 class="v2-title hall__title">Obsesión con la pérdida</h2>
           </div>
           <div class="hall__desc">
-            <!-- BORRADOR: revisar -->
-            <p class="etapa__desc">Los asistentes vuelven a su estación y, de vuelta en Unreal, recorren un pasillo recto entre pilas de los objetos que parecían perdidos, ahora repetidos por todos lados: ya no pueden dejar de verlos. Al final del pasillo, sobre una pila más chica, los esperan los Oculus.</p>
+            <p class="etapa__desc">Los asistentes vuelven a su estación y, de vuelta en Unreal, recorren un pasillo recto entre pilas de los objetos que parecían perdidos, ahora repetidos por todos lados: ya no pueden dejar de verlos. Al final del pasillo, sobre una pila más chica, los espera "La Cámara del Resignificamiento".</p>
           </div>
         </div>
       </div>
-      <figure class="e5-foto">
-        <figcaption class="e5-foto__lbl">Escenario de Unreal</figcaption>
-        <img src="assets/img/unreal/transicion-vr.webp" width="1600" height="900" alt="El pasillo de Unreal entre pilas de objetos en blanco y negro (llaves, mates, cuadernos, cajas) que llevan a los Oculus, sobre una pila más chica al fondo" loading="lazy" decoding="async">
-      </figure>
     </section>
 
     <!-- ===================== 8 · ETAPA 6 ===================== -->
-    <section id="e6" class="v2-sec etapa etapa--narr tono-red" data-where="oculus+fisico" style="--acc:var(--celeste)" data-voces="e6" data-voces-titulo="Etapa 6 · Búsqueda del significado" data-voces-desde=".narrativa__bloque:nth-child(3)" data-rail="6 · Búsqueda del significado">
+    <section id="e6" class="v2-sec etapa etapa--narr tono-red" data-where="fisico" style="--acc:var(--celeste)" data-rail="6 · Búsqueda del significado">
       <div class="trama-sep" aria-hidden="true"></div>
       <div class="deco" aria-hidden="true"></div>
       <header class="etapa__head">
-        <p class="etapa__lugar">Etapa 6: con los Oculus y en el espacio físico</p>
+        <p class="etapa__lugar">Etapa 6: en el espacio físico</p>
         <h2 class="v2-title">Búsqueda del significado</h2>
         <!-- BORRADOR: revisar -->
-        <p class="etapa__desc">Los asistentes se ponen los Oculus, que funcionan como un detector de significado: buscan tres esferas que brillan entre los objetos y las depositan en un tótem.</p>
+        <p class="etapa__desc">Los asistentes vuelven al espacio físico: en La Cámara del Resignificamiento cada uno graba el nuevo significado de su objeto y, al final, lo recupera.</p>
       </header>
       <div class="narrativa" data-narrativa style="--ar:16 / 9">
         <div class="narrativa__media"><figure class="narrativa__marco">
           <div class="narrativa__lienzo">
-            <img data-img="0" src="assets/img/unreal/vr-01.webp" width="1600" height="900" alt="Con los Oculus: el escenario en wireframe, los objetos reducidos a sus líneas y una esfera amarilla para recolectar" loading="lazy" decoding="async">
-            <img data-img="1" src="assets/img/unreal/vr-02.webp" width="1600" height="900" alt="Con las tres esferas recolectadas, se eleva un tótem de luz en el centro del pasillo" loading="lazy" decoding="async">
-            <img data-img="2" src="assets/img/unreal/vr-03.webp" width="1600" height="900" alt="Frente al tótem, la indicación para depositar el significado" loading="lazy" decoding="async">
-            <img data-img="3" src="assets/img/unreal/vr-04.webp" width="1600" height="900" alt="El mensaje final: depositaste el significado en el tótem, es momento de sacarse los Oculus y recuperar el objeto" loading="lazy" decoding="async">
-            <img data-img="4" src="assets/img/unreal/aula.webp" width="1600" height="900" alt="De vuelta en el aula: el tótem físico, donde esperan los objetos" loading="lazy" decoding="async">
+            <img data-img="0" src="assets/img/fisico/e6_camara.jpg" width="1600" height="900" alt="El espacio físico a oscuras: solo está iluminada La Cámara del Resignificamiento, la cabina con micrófono de la pared derecha" loading="lazy" decoding="async">
           </div>
         </figure></div>
         <div class="narrativa__textos">
-          <p class="narrativa__bloque" data-img="0">Con los Oculus puestos, el mismo escenario de la etapa anterior se ve en wireframe.</p>
-          <p class="narrativa__bloque" data-img="0">Los participantes usan los Oculus como un detector: entre los objetos brillan tres esferas y sus sonidos los guían hasta cada una para recolectarlas.</p>
-          <p class="narrativa__bloque" data-img="1">Una vez recolectadas todas las esferas, se eleva un tótem similar al que se encuentra en el espacio físico.</p>
-          <p class="narrativa__bloque" data-img="2">En él deben depositar las esferas.</p>
-          <p class="narrativa__bloque" data-img="3">Al hacerlo, la voz les dice que se quiten los oculus y vayan al tótem físico.</p>
-          <p class="narrativa__bloque" data-img="4">Una vez ahí, encontrarán sus objetos dentro de esferas similares a las que depositaron en el mundo digital.</p>
+          <!-- BORRADOR: revisar -->
+          <p class="narrativa__bloque" data-img="0">En esta etapa, la actividad sucede en el espacio físico: se ilumina La Cámara del Resignificamiento.</p>
+          <!-- BORRADOR: revisar -->
+          <p class="narrativa__bloque" data-img="0">Allí, cada participante se graba contando qué significado le da ahora a su objeto, ahora que ya no está con él.</p>
+          <!-- BORRADOR: revisar -->
+          <p class="narrativa__bloque" data-img="0">Después, van al tótem físico: ahí encuentran sus objetos, cada uno dentro de una esfera.</p>
         </div>
       </div>
     </section>
@@ -805,6 +829,6 @@
   <script src="js/vendor/DrawSVGPlugin.min.js"></script>
   <script src="js/vendor/ScrollTrigger.min.js"></script>
   <script src="js/vendor/SplitText.min.js"></script>
-  <script type="module" src="js/v2.js?v=20261122a"></script>
+  <script type="module" src="js/v2.js?v=20261204a"></script>
 </body>
 </html>

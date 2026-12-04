@@ -639,10 +639,10 @@ html { overflow-anchor: none; }
 /* el tótem vacío: un poco de humo de hielo seco, solo en el cuenco donde se dejan los objetos */
 .narrativa__humo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .niebla { position: absolute; inset: 0; container-type: size; pointer-events: none; overflow: hidden; }
-.niebla::after { content: ""; position: absolute; left: 75.5%; top: 55.5%; width: 6cqw; height: 2.6cqh; translate: -50% -50%; border-radius: 50%;
+.niebla::after { content: ""; position: absolute; left: 65.3%; top: 54%; width: 6cqw; height: 2.6cqh; translate: -50% -50%; border-radius: 50%;
   background: radial-gradient(closest-side, rgb(245 248 255 / .7), rgb(245 248 255 / .25) 60%, transparent); filter: blur(3px); animation: n-respira 3.6s ease-in-out infinite; }
 @keyframes n-respira { 50% { opacity: .65; scale: 1.06 1.12; } }
-.niebla i { position: absolute; left: 75.5%; top: 55%; width: 4.5cqw; height: 2.6cqh; border-radius: 50%; opacity: 0;
+.niebla i { position: absolute; left: 65.3%; top: 53.5%; width: 4.5cqw; height: 2.6cqh; border-radius: 50%; opacity: 0;
   background: radial-gradient(closest-side, rgb(244 247 255 / .8), rgb(244 247 255 / .3) 55%, transparent); filter: blur(3px); }
 .n-sube { animation: n-desborda 6s linear var(--d) infinite; }
 .n-suelo { display: none; }
@@ -736,3 +736,24 @@ html { overflow-anchor: none; }
 /* la devolución: el texto gris, un poco más grande */
 .devolucion__head .devolucion__txt { font-size: clamp(1.15rem, 1rem + .5vw, 1.4rem); line-height: 1.45; }
 @media (max-width: 899px) { .origen__img--llavero img { height: min(50vh, 420px); } }
+
+/* ============================ RONDA 26 ============================ */
+/* marco vacío: espera su imagen (misma proporción que las demás, sin textos) */
+.marco-vacio { width: 100%; aspect-ratio: 16 / 9; margin: 0; border-radius: 18px; border: 1px solid var(--ink-10); background: #2a1d6b; }
+.marco-vacio__capa { background: #2a1d6b; }
+
+/* antesala */
+.antesala { padding-block: var(--s-9); }
+.antesala__in { width: min(980px, 100%); margin-inline: auto; display: grid; justify-items: center; gap: var(--s-5); text-align: center; }
+.antesala__titulo { font-size: clamp(2.2rem, 1.2rem + 2.6vw, 3.8rem); }
+.antesala__txt { margin: 0; max-width: 46ch; font-size: var(--t-lg); line-height: 1.45; text-wrap: balance; }
+
+/* Etapa 2: la luz del espacio físico al entrar a cada mundo */
+.mundo-luz { width: min(720px, 100%); margin: 0; display: grid; gap: var(--s-3); justify-items: center; }
+.mundo-luz img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--ink-10); }
+.mundo-luz figcaption { font-size: var(--t-base); line-height: 1.4; color: var(--ink-70); text-align: center; }
+.llave__panel--intro .mundo-luz { width: min(560px, 46vw, calc((100vh - 470px) * 16 / 9)); }
+@media (max-width: 899px) { .llave__panel--intro .mundo-luz { width: min(100%, calc((100vh - 420px) * 16 / 9)); } }
+
+/* Etapa 5: la cámara al final del pasillo (reemplaza a los Oculus) */
+.hall__end .oculus svg { width: clamp(120px, 14vw, 200px); }
