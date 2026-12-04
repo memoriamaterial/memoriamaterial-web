@@ -8,7 +8,7 @@ Sitio estático en `docs/` (GitHub Pages, rama `claude/version-2`). La versión 
 - En el espacio físico hay **sillas** dispuestas como en el segundo escenario del mundo del mate: tres bien puestas, con Oculus apoyados. Todavía no tienen imagen, así que no hay cambios visuales en la web.
 - Existe una **antesala** entre el espacio físico y la Etapa 1, con una secuencia corta de 5 imágenes (`antesala-01` a `antesala-05`).
 - El segundo escenario del **mundo del mate** se recorre con Oculus.
-- El **mundo del cuaderno** ya no tiene el libro de recetas: su segundo escenario es un diario que se dibuja con la voz. Falta su imagen.
+- El **mundo del cuaderno** ya no tiene el libro de recetas: su segundo escenario es un diario que se dibuja con la voz (`cuaderno-diario`).
 - En la web se dice **«espacio físico»**, nunca «aula».
 - Se van a sumar **voces nuevas** con estos cambios (la Etapa 6 quedó sin reproductor de voz hasta entonces).
 
